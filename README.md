@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0940-distinct-subsequences-ii](https://github.com/Purjeet979/CodeLeet/tree/master/0940-distinct-subsequences-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Purjeet979/CodeLeet/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Purjeet979/CodeLeet/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [1844-replace-all-digits-with-characters](https://github.com/Purjeet979/CodeLeet/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/Purjeet979/CodeLeet/tree/master/1927-sum-game) |
 | [1980-find-unique-binary-string](https://github.com/Purjeet979/CodeLeet/tree/master/1980-find-unique-binary-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Purjeet979/CodeLeet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
