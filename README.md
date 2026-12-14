@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/Purjeet979/CodeLeet/tree/master/1872-stone-game-viii) |
 | [1980-find-unique-binary-string](https://github.com/Purjeet979/CodeLeet/tree/master/1980-find-unique-binary-string) |
 | [2029-stone-game-ix](https://github.com/Purjeet979/CodeLeet/tree/master/2029-stone-game-ix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Purjeet979/CodeLeet/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Purjeet979/CodeLeet/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Purjeet979/CodeLeet/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2295-replace-elements-in-an-array](https://github.com/Purjeet979/CodeLeet/tree/master/2295-replace-elements-in-an-array) |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Purjeet979/CodeLeet/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1872-stone-game-viii](https://github.com/Purjeet979/CodeLeet/tree/master/1872-stone-game-viii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Purjeet979/CodeLeet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Purjeet979/CodeLeet/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Purjeet979/CodeLeet/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Purjeet979/CodeLeet/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Purjeet979/CodeLeet/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0835-image-overlap](https://github.com/Purjeet979/CodeLeet/tree/master/0835-image-overlap) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Purjeet979/CodeLeet/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Purjeet979/CodeLeet/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Tree
 |  |
